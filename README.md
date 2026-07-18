@@ -29,4 +29,4 @@ The robot uses a pair of front-mounted IR sensor modules to detect a nearby wall
 
 ## Related project
 
-This same chassis and electronics were later reprogrammed for line-following behavior — see [`line-following-robot`](https://github.com/2300090126/line-following-robot).
+This same chassis and electronics were later reprogrammed for line-following behavior — see [`line-following-robot`]([https://github.com/2300090126/line-following-robot](https://github.com/2300090126/wall-following-robot/blob/main/media/wall%20following%20robot.mp4)).
