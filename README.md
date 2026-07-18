@@ -33,4 +33,4 @@ This same chassis and electronics were later reprogrammed for line-following beh
 
 ## Demo Video
 
-[▶ Watch the wall-following robot in action]([https://github.com/2300090126/wall-following-robot/blob/main/media/wall%20following%20robot.mp4](https://youtube.com/shorts/I9-JK211lPg?feature=share))
+[![Watch the demo](https://img.youtube.com/vi/I9-JK211lPg/maxresdefault.jpg)](https://youtube.com/shorts/I9-JK211lPg)
