@@ -33,4 +33,4 @@ This same chassis and electronics were later reprogrammed for line-following beh
 
 ## Demo Video
 
-[![Watch the demo](thumbnail.jpg)(https://img.youtube.com/vi/I9-JK211lPg/maxresdefault.jpg)](https://youtube.com/shorts/I9-JK211lPg)
+[![YouTube](https://img.shields.io/badge/▶-Watch%20on%20YouTube-red?style=for-the-badge&logo=youtube)](https://youtube.com/shorts/I9-JK211lPg)
